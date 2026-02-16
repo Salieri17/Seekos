@@ -1,0 +1,29 @@
+:root {
+  --ink: #0d0f14;
+  --paper: #f1ede4;
+  --panel: #fbf7ef;
+  --accent: #364459;
+  --accent-strong: #1b2230;
+  --muted: #6b707c;
+  --shadow: rgba(20, 20, 20, 0.08);
+}
+
+body[data-theme="dark"] {
+  --ink: #e3e7f0;
+  --paper: #10131a;
+  --panel: #151a24;
+  --accent: #8bb6c9;
+  --accent-strong: #d2e3f5;
+  --muted: #8c95a3;
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+body[data-theme="red"] {
+  --ink: #ffd7d2;
+  --paper: #160909;
+  --panel: #221010;
+  --accent: #ff6b5e;
+  --accent-strong: #ffc2bb;
+  --muted: #d49a91;
+  --shadow: rgba(0, 0, 0, 0.6);
+}

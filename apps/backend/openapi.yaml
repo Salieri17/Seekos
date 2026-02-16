@@ -1,0 +1,73 @@
+openapi: 3.0.3
+info:
+  title: Seekos API
+  version: 0.1.0
+servers:
+  - url: http://localhost:4000
+paths:
+  /api/auth/register:
+    post:
+      summary: Register user
+  /api/auth/login:
+    post:
+      summary: Login user
+  /api/auth/logout:
+    post:
+      summary: Logout user
+  /api/auth/me:
+    get:
+      summary: Get current user
+  /api/calendar:
+    get:
+      summary: List calendar events
+    post:
+      summary: Create calendar event
+  /api/calendar/{id}:
+    get:
+      summary: Get calendar event
+    put:
+      summary: Update calendar event
+    delete:
+      summary: Delete calendar event
+  /api/news:
+    get:
+      summary: List news items
+    post:
+      summary: Create news item
+  /api/news/{id}:
+    get:
+      summary: Get news item
+    put:
+      summary: Update news item
+    delete:
+      summary: Delete news item
+  /api/community:
+    get:
+      summary: List media posts
+    post:
+      summary: Create media post
+  /api/community/{id}:
+    get:
+      summary: Get media post
+    put:
+      summary: Update media post
+    delete:
+      summary: Delete media post
+  /api/weather:
+    get:
+      summary: List weather snapshots
+  /api/weather/visibility:
+    post:
+      summary: Create visibility snapshot
+  /api/journal:
+    get:
+      summary: List journal entries
+    post:
+      summary: Create journal entry
+  /api/journal/{id}:
+    get:
+      summary: Get journal entry
+    put:
+      summary: Update journal entry
+    delete:
+      summary: Delete journal entry
